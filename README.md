@@ -14,7 +14,7 @@
 
 - 💬 Ask me about **Computer Engineering, Linux**
 
-- 📄 Know about my experiences [Resume](https://github.com/akshaykhoje/Resume/blob/main/Akshay%20Khoje%20Resume.pdf)
+- 📄 Know about my experiences [Resume](https://github.com/akshaykhoje/Resume/blob/main/SWE_Akshay_Khoje_Resume.pdf)
 
 - ⚡ Hobbies : **I enjoy reading psychology books, watching movies and anime**
 </div>
