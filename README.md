@@ -29,6 +29,7 @@
 <a href="https://akshaykhoje.hashnode.dev/" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/hashnode/hashnode-icon.svg" alt="@akshaykhoje" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/akshaykhoje" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="akshaykhoje" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/akshay8723" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="akshay8723" height="30" width="40" /></a>
+<a href="https://takeuforward.org/profile/akshay8723" target="blank"><img align="center" src="https://icon.horse/icon/takeuforward.org" alt="akshay8723" height="30" width="40" /></a>
 </p>
 </div>
 
