@@ -1,102 +1,110 @@
-[//]:#[![MasterHead](https://media.giphy.com/media/ko7twHhomhk8E/giphy.gif)](https://www.google.com/)
 <h1 align="center">Hi 👋, I'm Akshay Khoje</h1>
-<h3 align="center">Passionate Software Developer and Security Enthusiast from India 🚀</h3>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D1B2&center=true&vCenter=true&width=640&lines=Software+Engineer+%7C+Golang+%26+Python;Building+secure%2C+cloud-native+systems;Privileged+Access+%26+Zero+Trust+Security;Exploring+agentic+AI+for+real-world+support" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Based%20in-Pune%2C%20India-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Security%20Engineering-d73a49?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open%20to-Golang%20Collaboration-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=akshaykhoje&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+</p>
+
+## 🌐 Let's Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/akshay-khoje"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://dev.to/akshay_khoje"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
+  <a href="https://akshaykhoje.hashnode.dev/"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" /></a>
+  <a href="https://www.leetcode.com/akshay8723"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.hackerrank.com/akshaykhoje"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
+  <a href="https://takeuforward.org/profile/akshay8723"><img src="https://img.shields.io/badge/takeUforward-FF0000?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  📄 <a href="https://github.com/akshaykhoje/Resume/blob/main/SWE_Akshay_Khoje_Resume.pdf"><b>View my resume</b></a>
+</p>
 
 ---
 
-<div align="left">
+## 👨‍💻 About Me
 
-- 🌱 I’m currently learning **Golang, Cloud and DevOps**
+I'm a software engineer who enjoys building **secure, scalable backend systems**. At **Mastercard**, I work on a global **Privileged Access Management (PAM)** platform, writing Go and Python services and designing cloud integrations across **AWS and Azure**. I also built an **agentic AI support chatbot** that helps deflect customer queries.
 
-- 👯 I’m looking to collaborate on **Golang**
+I like understanding how systems work under the hood, from Linux internals to identity protocols, and I enjoy sharing what I learn.
 
-- 📝 Occasionally I write articles on [Hashnode](https://akshaykhoje.hashnode.dev/) or [dev.to](https://dev.to/akshay_khoje/)
-
-- 💬 Ask me about **Computer Engineering, Linux**
-
-- 📄 Know about my experiences [Resume](https://github.com/akshaykhoje/Resume/blob/main/SWE_Akshay_Khoje_Resume.pdf)
-
-- ⚡ Hobbies : **I enjoy reading psychology books, watching movies and anime**
-</div>
-
----
-
-<div align="left">
-<h3 >My Online Presence</h3>
-<p >
-<a href="https://dev.to/akshay_khoje" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="akshay_khoje" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/akshay-khoje" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akshay-khoje" height="30" width="40" /></a>
-<a href="https://akshaykhoje.hashnode.dev/" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/hashnode/hashnode-icon.svg" alt="@akshaykhoje" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/akshaykhoje" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="akshaykhoje" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/akshay8723" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="akshay8723" height="30" width="40" /></a>
-<a href="https://takeuforward.org/profile/akshay8723" target="blank"><img align="center" src="https://icon.horse/icon/takeuforward.org" alt="akshay8723" height="30" width="40" /></a>
-</p>
-</div>
+- 🔐 **Working on:** Privileged access, Zero Trust security, identity and access (OAuth 2.0, OIDC, JWKS)
+- ☁️ **Cloud and infrastructure:** AWS, Azure, Kubernetes, Docker, Terraform
+- 🤖 **Exploring:** Agentic AI systems, LLM-powered support automation
+- 🌱 **Currently learning:** Deeper Golang, cloud architecture and distributed systems
+- 👯 **Looking to collaborate on:** Golang projects, security tooling, cloud-native open source
+- 💬 **Ask me about:** Computer Engineering, Linux, Go, security engineering
+- 📚 **Off the keyboard:** Psychology books, movies and anime
 
 ---
 
-<h2 align="left">Technologies I have worked on:</h2>
-<div align="left">
-<h3 >Programming Languages</h3>
+## 🛠️ Tech Stack
+
+**Languages**
+
 <p>
-  <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
+  <img src="https://skillicons.dev/icons?i=go,py,c,cpp,java,js&perline=6" />
 </p>
-<h3 >Backend Development and Tools</h3>
+
+**Backend and Cloud-Native**
+
 <p>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
-  <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a>
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-icon.svg" alt="flask" width="40" height="40"/> </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,docker,kubernetes,terraform,aws,azure,linux,bash,git&perline=11" />
 </p>
-<h3 >Frontend Development</h3>
+
+**Databases**
+
 <p>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase&perline=5" />
 </p>
-<h3 >Mobile App Development</h3>
+
+**Frontend and AI/ML**
+
 <p>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tensorflow,opencv,sklearn,pandas&perline=7" />
 </p>
-<h3 >Databases</h3>
-<p>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-</p>
-<h3 >AI/ML</h3>
-<p>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a>
-</p>
-<h3 >DevOps</h3>
-<p>
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-    <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a>
-    <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-    <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-     <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/336126/terminal.svg" alt="bash" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-</p>
-<h3 >GIS</h3>
-<p>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://wiki.openstreetmap.org/w/images/thumb/5/5e/OSM-Notes.svg/120px-OSM-Notes.svg.png" alt="osm" width="40" height="40"/> </a>
-</p>
-</div>
 
 ---
 
-<div align="center" style="display: flex; justify-content: center; gap: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=akshaykhoje&show_icons=true&locale=en&layout=compact" alt="akshaykhoje" />
-  <img src="https://github-readme-stats.vercel.app/api?username=akshaykhoje&show_icons=true&locale=en" alt="akshaykhoje" />
-</div>
+## 🚀 What I've Been Building
+
+| Area | What it involves |
+|------|------------------|
+| 🔐 **Privileged Access Management** | Go and Python microservices on a global PAM platform built on Teleport, with a focus on secure, auditable access |
+| ☁️ **Azure and AWS integrations** | Architecture flows, design decisions and Go code for Azure PIM and cloud-service integrations, including JWKS-based identity flows |
+| 🤖 **Agentic AI support chatbot** | A Python-based agentic chatbot that deflects customer queries for the PAM product |
+| 🛡️ **Security engineering** | Zero Trust principles, identity protocols and compliance-minded engineering |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=akshaykhoje&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshaykhoje&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=akshaykhoje&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## ✍️ Writing
+
+I occasionally write about what I learn on [Hashnode](https://akshaykhoje.hashnode.dev/) and [dev.to](https://dev.to/akshay_khoje/).
+
+---
+
+<p align="center"><i>Always happy to talk Go, security or cloud. Open an issue or say hi! 👋</i></p>
